@@ -32,7 +32,6 @@ I build practical AI systems and full-stack products, with a focus on retrieval,
 | [AI Safety Content Guide](https://github.com/sidhesh0706/safetycontent) | Built a Streamlit learning platform with deepfake forensics, prompt-injection labs, scam-response practice, and digital-literacy resources. |
 | [IMC Prosperity](https://github.com/sidhesh0706/imc) | Developed Python trading submissions for Rounds 1–3, with a documented Round 3 finish of Global #346 and India #57. |
 | [Warehouse Logistics](https://github.com/sidhesh0706/warehouselogistics) | Built a SQLite-backed inventory system with stock movements, operational triggers, alerts, and a browser-based Python dashboard. |
-| [Aition](https://github.com/suyashkumar102/Aition) | Contributed dashboard UI/UX refinements—visual hierarchy, audit-state clarity, graph colors, and responsive behavior—to this collaborative fairness-auditing project. |
 
 ## Stack
 
