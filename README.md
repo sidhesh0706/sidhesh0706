@@ -1,46 +1,67 @@
-# Sidhesh Panda
+<div align="center">
 
-**Computer Science undergraduate (Class of 2028) at CMR Institute of Technology, Bengaluru.**
+# Sidhesh
 
-I build software across backend engineering, cloud infrastructure, applied AI and data-driven products. My recent work focuses on reliable APIs, transactional state, optimization, evaluation and end-to-end delivery.
+### AI engineering. Full-stack product building. Competitive problem solving.
 
-## Experience
+I build practical AI systems and full-stack products, with a focus on retrieval, evaluation, dependable tooling, and clear user value.
 
-**AI Engineering Intern · Cloudaeon (July–September 2026)**
+**Currently:** AI Intern — working on RAG pipelines, retrieval systems, embeddings, and practical enterprise AI tooling.
 
-Worked on an internal RAG assistant using document ingestion, vector retrieval, FastAPI, PostgreSQL and a React frontend.
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=2500&pause=850&color=38BDF8&center=true&vCenter=true&width=720&lines=Applied+AI+%2B+full-stack+execution;RAG%2C+retrieval%2C+and+agent+workflows;Products+built+to+be+used+and+evaluated;IMC+Prosperity+4+%E2%80%94+Global+%23346+%7C+India+%2357" alt="Applied AI, full-stack product, and competitive problem-solving focus" />
 
-## Selected projects
+</div>
 
-| Project | Engineering focus |
-| --- | --- |
-| [WarmRelay](https://github.com/sidhesh0706/WarmRelay) · [Live AWS app](https://main.d1ay6pr129wze4.amplifyapp.com/) | Adaptive winter relief dispatch built for AWS × WeMakeDevs Winter Hacks 2026. Serverless APIs, DynamoDB transactions, concurrent claim protection and a reproducible 500-scenario allocation benchmark. Priority allocated 21.3% more urgent blankets than FCFS with 1.5% more estimated travel. |
-| [OceanTwin](https://github.com/sidhesh0706/OceanTwin) | Scientific ocean-data validation platform integrating 54 measured Argo profiles with historical model and satellite data, profile comparison metrics, and validated NetCDF/CSV ingestion. Selected in CMRIT's internal Smart India Hackathon 2026 round. |
-| [ReleaseGuard](https://github.com/sidhesh0706/ReleaseGuard) | Evidence-based deployment risk review covering code changes, tests, security, dependency risk and rollback readiness. Built with Team LLmborghini, first place at Agent Forge 2026. |
-| [Smart Warehouse Logistics](https://github.com/sidhesh0706/warehouselogistics) | Nine-table SQLite inventory and fulfillment system with transactional stock movements, SQL triggers, alerts, action logs and a browser dashboard. |
-| [SkillMint AI](https://github.com/sidhesh0706/skillmint-ai) · [Live demo](https://skillmint-ai.vercel.app/) | Next.js career workspace with six tools, server-side Groq inference, dynamic routes and browser-based generation history. |
+---
 
-## More work
+## Proof
 
-- [project8PM](https://github.com/sidhesh0706/project8PM) - OpenEnv helpdesk and security operations benchmark for evaluating policy-aware agent investigation and escalation.
-- [AI Safety Content Guide](https://github.com/sidhesh0706/safetycontent) - Streamlit platform for deepfake forensics, prompt-injection labs and digital literacy.
-- [IMC Prosperity](https://github.com/sidhesh0706/imc) - Python algorithmic trading submissions for Rounds 1–3. Round 3 documented finish of global #346 and India #57.
+| Signal | Evidence |
+|---|---|
+| Current AI internship | Working on RAG pipelines, embeddings, vector retrieval, LLM systems, AI agents, and enterprise AI tooling |
+| Competition performance | [IMC Prosperity 4](https://github.com/sidhesh0706/imc) Round 3 — Global #346, India #57 |
+| Shipped product | [SkillMint AI](https://skillmint-ai.vercel.app/) is a live AI career workspace with six focused tools and a no-signup workflow |
+| Technical range | Python, TypeScript, React, Next.js, FastAPI, Streamlit, SQLite, evaluation workflows, retrieval systems, and deployment |
 
-## Technical skills
+## Selected Builds
 
-- **Languages:** Java, Python, SQL, TypeScript, JavaScript
-- **Backend and cloud:** FastAPI, REST APIs, AWS Lambda, API Gateway, DynamoDB, Cognito, Amplify, PostgreSQL, SQLite
-- **Frontend:** React, Next.js, HTML, CSS, Tailwind CSS
-- **AI and data:** RAG, LLMs, LangChain, vector databases, NumPy, pandas
-- **Engineering:** Git, Docker, pytest, API testing, data structures, algorithms, relational database design
+| Build | Signal |
+|---|---|
+| [SkillMint AI](https://github.com/sidhesh0706/skillmint-ai) | Built and deployed a Next.js AI career workspace with six focused workflows, server-side model calls, browser persistence, and route QA. [Live demo](https://skillmint-ai.vercel.app/) |
+| [project8PM](https://github.com/sidhesh0706/project8PM) | Built an OpenEnv IT helpdesk and security benchmark for evaluating policy-aware agent investigation, state management, and safe escalation. |
+| [AI Safety Content Guide](https://github.com/sidhesh0706/safetycontent) | Built a Streamlit learning platform with deepfake forensics, prompt-injection labs, scam-response practice, and digital-literacy resources. |
+| [IMC Prosperity](https://github.com/sidhesh0706/imc) | Developed Python trading submissions for Rounds 1–3, with a documented Round 3 finish of Global #346 and India #57. |
+| [Warehouse Logistics](https://github.com/sidhesh0706/warehouselogistics) | Built a SQLite-backed inventory system with stock movements, operational triggers, alerts, and a browser-based Python dashboard. |
 
-## Achievements
+## Stack
 
-- First place, Agent Forge 2026 agentic AI hackathon (ReleaseGuard).
-- Smart India Hackathon 2026 internal selection (OceanTwin).
-- NPTEL Programming in Java - 96%, Gold Elite.
-- Technical Head, MindSpark CMRIT (2025–2026).
+<p>
+  <img src="https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=FFD43B" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-0F172A?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
+  <img src="https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Streamlit-0F172A?style=flat-square&logo=streamlit&logoColor=FF4B4B" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/SQLite-0F172A?style=flat-square&logo=sqlite&logoColor=003B57" alt="SQLite" />
+  <img src="https://img.shields.io/badge/scikit--learn-0F172A?style=flat-square&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/Pandas-0F172A?style=flat-square&logo=pandas&logoColor=FFFFFF" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Docker-0F172A?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
+</p>
 
-Open to software development and AI engineering internships.
+## Now
 
-[LinkedIn](https://www.linkedin.com/in/sidhesh-panda/) · [LeetCode](https://leetcode.com/u/sidheshpanda/) · [GitHub repositories](https://github.com/sidhesh0706?tab=repositories)
+- Production RAG systems and retrieval evaluation
+- Agent workflows and dependable AI tooling
+- Full-stack AI products with clear user value
+
+---
+
+<div align="center">
+
+### Open to future AI engineering opportunities, hackathon teams, technical collaborations, and ambitious product work.
+
+[GitHub](https://github.com/sidhesh0706) · [SkillMint live demo](https://skillmint-ai.vercel.app/) · LinkedIn: **[https://www.linkedin.com/in/sidhesh-panda/]** · Email: **[sidheshpanda0706@gmail.com]**
+
+</div>
