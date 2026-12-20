@@ -14,15 +14,9 @@ I build practical AI systems and full-stack products, with a focus on reliable b
 
 ---
 
-## Contribution Activity
-
-<p align="center">
-  <a href="https://github.com/sidhesh0706#year-link-2026">
-    <img src="https://ghchart.rshah.org/38BDF8/sidhesh0706" alt="Sidhesh's public GitHub contribution heatmap over the past year" width="720" />
-  </a>
-</p>
-
 ## Proof
+
+[View my GitHub contribution activity](https://github.com/sidhesh0706#user-content-contribution-activity)
 
 | Signal | Evidence |
 |---|---|
