@@ -1,1 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="132" viewBox="0 0 960 132" role="img" aria-labelledby="title desc"><title id="title">Highlights</title><desc id="desc">First place Agent Forge; IMC Prosperity global rank 346; CGPA 9.17 out of 10; NPTEL Java 96 percent Gold plus Elite.</desc><g font-family="Segoe UI,Arial,sans-serif"><rect x="1" y="1" width="232" height="130" rx="16" fill="#111D2E" stroke="#344B61"/><rect x="15" y="16" width="3" height="100" rx="1.5" fill="#F8C778"/><text x="31" y="57" fill="#F8C778" font-size="36" font-weight="700" letter-spacing="-1">1st</text><text x="32" y="84" fill="#F0F5FA" font-size="15" font-weight="600">Agent Forge</text><text x="32" y="106" fill="#A5B8CB" font-size="12">Hackathon winner</text><rect x="243" y="1" width="232" height="130" rx="16" fill="#111D2E" stroke="#344B61"/><rect x="257" y="16" width="3" height="100" rx="1.5" fill="#86C7FF"/><text x="273" y="57" fill="#86C7FF" font-size="36" font-weight="700" letter-spacing="-1">#346</text><text x="274" y="84" fill="#F0F5FA" font-size="15" font-weight="600">IMC Prosperity</text><text x="274" y="106" fill="#A5B8CB" font-size="12">Global · Round 3</text><rect x="485" y="1" width="232" height="130" rx="16" fill="#111D2E" stroke="#344B61"/><rect x="499" y="16" width="3" height="100" rx="1.5" fill="#62D6B0"/><text x="515" y="57" fill="#62D6B0" font-size="36" font-weight="700" letter-spacing="-1">9.17</text><text x="516" y="84" fill="#F0F5FA" font-size="15" font-weight="600">CGPA / 10</text><text x="516" y="106" fill="#A5B8CB" font-size="12">Computer Science</text><rect x="727" y="1" width="232" height="130" rx="16" fill="#111D2E" stroke="#344B61"/><rect x="741" y="16" width="3" height="100" rx="1.5" fill="#ADABFB"/><text x="757" y="57" fill="#ADABFB" font-size="36" font-weight="700" letter-spacing="-1">96%</text><text x="758" y="84" fill="#F0F5FA" font-size="15" font-weight="600">NPTEL Java</text><text x="758" y="106" fill="#A5B8CB" font-size="12">Gold + Elite</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="56" viewBox="0 0 960 56" role="img" aria-labelledby="title desc">
+<title id="title">Rotating engineering highlights</title>
+<desc id="desc">First place at Agent Forge 2026, IMC Prosperity 4 Global rank 346, CGPA 9.17, and AI Engineering Internship at Cloudaeon.</desc>
+<defs><clipPath id="typingClip"><rect x="0" y="0" width="960" height="56"/></clipPath></defs>
+<style>
+  .line{fill:#58A6FF;font-family:Segoe UI,Arial,sans-serif;font-size:27px;font-weight:600;letter-spacing:.2px;text-anchor:middle}
+  .line{opacity:0;animation:rotate 12s linear infinite}
+  .first{opacity:1;animation-delay:0s}
+  .second{animation-delay:3s}
+  .third{animation-delay:6s}
+  .fourth{animation-delay:9s}
+  @keyframes rotate{0%{opacity:0}2%,21%{opacity:1}25%,100%{opacity:0}}
+  @media(prefers-color-scheme:light){.line{fill:#0969DA}}
+  @media(prefers-reduced-motion:reduce){.line{animation:none;opacity:0}.first{opacity:1}}
+</style>
+<g clip-path="url(#typingClip)" fill="#58A6FF" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="600" text-anchor="middle">
+<text x="480" y="35" class="line first" opacity="1">1st Place at Agent Forge 2026</text>
+<text x="480" y="35" class="line second" opacity="0">IMC Prosperity 4 — Global #346</text>
+<text x="480" y="35" class="line third" opacity="0">9.17 CGPA · CMR Institute of Technology</text>
+<text x="480" y="35" class="line fourth" opacity="0">AI Engineering Intern at Cloudaeon</text>
+</g></svg>

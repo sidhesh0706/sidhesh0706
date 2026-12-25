@@ -11,7 +11,7 @@
   I build practical AI and software systems: from retrieval and evaluation to cloud backends and products people can use. Previously an AI Engineering Intern at Cloudaeon.
 </div>
 
-<img src="assets/showcase/highlights.svg" width="100%" alt="1st place at Agent Forge 2026; IMC Prosperity Round 3 global rank 346; CGPA 9.17 out of 10; NPTEL Programming in Java score 96%, Gold Elite." />
+<p align="center"><img src="assets/showcase/highlights.svg" width="100%" alt="Rotating highlights: first place at Agent Forge 2026; IMC Prosperity 4 global rank 346; CGPA 9.17; AI Engineering Intern at Cloudaeon." /></p>
 
 ## Featured builds
 
@@ -54,9 +54,11 @@
   </tr>
 </table>
 
-## Engineering ecosystem
+## Beyond the featured builds
 
-<img src="assets/showcase/ecosystem.svg" width="100%" alt="Engineering ecosystem: ReleaseGuard — evidence and safeguards; OceanTwin — data and visualization; SkillMint AI — product and evaluation; WarmRelay — cloud and reliability. Connected by reliable systems, applied AI, APIs and data." />
+<img src="assets/showcase/ecosystem.svg" width="100%" alt="Additional projects: MediQuery — clinical retrieval and citations; project8PM — operational agent evaluation; AI Safety Content Guide — security education; IMC Prosperity — algorithmic trading." />
+
+<p align="center"><a href="https://github.com/sidhesh0706/MediQuery">MediQuery</a> · <a href="https://github.com/sidhesh0706/project8PM">project8PM</a> · <a href="https://github.com/sidhesh0706/safetycontent">AI Safety Guide</a> · <a href="https://github.com/sidhesh0706/imc">IMC Prosperity</a></p>
 
 ## Experience &amp; milestones
 
@@ -84,28 +86,5 @@
 **Applied AI:** RAG, LLM evaluation, vector retrieval, LangChain, scikit-learn, NumPy, pandas  
 **Software engineering:** REST APIs, JavaScript, SQL, SQLite, Streamlit, testing, deployment, DSA &amp; OOP
 
-<details>
-  <summary><strong>More projects &amp; experiments</strong></summary>
+**Also built:** [Warehouse Logistics](https://github.com/sidhesh0706/warehouselogistics) — transactional SQLite inventory and fulfillment system.
 
-- [project8PM](https://github.com/sidhesh0706/project8PM) — OpenEnv IT helpdesk and security benchmark for policy-aware agent investigation and safe escalation.
-- [AI Safety Content Guide](https://github.com/sidhesh0706/safetycontent) — Streamlit platform for deepfake forensics, prompt-injection labs, scam-response practice and digital literacy.
-- [IMC Prosperity](https://github.com/sidhesh0706/imc) — Python algorithmic trading submissions and competition results.
-- [Warehouse Logistics](https://github.com/sidhesh0706/warehouselogistics) — nine-table SQLite inventory and fulfillment system with transactional updates, triggers and a browser dashboard.
-
-</details>
-
-## Currently
-
-Deepening reliable backend engineering, retrieval evaluation, agent workflows and cloud architecture while preparing for software engineering and AI internships.
-
-[View my GitHub contribution activity](https://github.com/sidhesh0706#user-content-contribution-activity)
-
----
-
-<div align="center">
-
-**Open to internships, technical collaborations, hackathon teams and ambitious product work.**
-
-[LinkedIn](https://www.linkedin.com/in/sidhesh-panda/) · [LeetCode](https://leetcode.com/u/sidheshpanda/) · [Email](mailto:sidheshpanda0706@gmail.com)
-
-</div>
