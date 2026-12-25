@@ -1,7 +1,9 @@
 <div align="center">
-  <img src="assets/showcase/hero.svg" alt="Sidhesh Panda · Backend engineering and applied AI · Computer Science, CMRIT ’28, Bengaluru" width="100%" />
+  <img src="assets/showcase/sidhesh-field-notes.webp" alt="Sidhesh Panda · Backend engineering and applied AI" width="100%" />
 
   <h3>I spend a lot of time thinking, “Wait, could I build that?” and then giving it a shot.</h3>
+
+  <img src="assets/showcase/highlights.svg" width="600" alt="1st place at Agent Forge 2026 · IMC Prosperity 4 global rank 346 · CGPA 9.17 at CMRIT · AI Engineering Intern at Cloudaeon" />
 
   <p>
     <a href="https://www.linkedin.com/in/sidhesh-panda/">LinkedIn</a> ·
