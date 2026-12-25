@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+<title id="title">OceanTwin scientific workflow illustration</title><desc id="desc">Conceptual visualization of model fields, measured Argo profiles, depth-resolved comparison and validation. This is a schematic, not a screenshot or measured data chart.</desc>
+<defs>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1880AA"/><stop offset=".36" stop-color="#145375"/><stop offset="1" stop-color="#0A2239"/></linearGradient>
+<linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102A3E"/><stop offset="1" stop-color="#0C1727"/></linearGradient>
+<pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#A2D6E8" opacity=".1"/></pattern>
+</defs>
+<rect width="800" height="500" rx="16" fill="url(#a)"/>
+<rect width="800" height="500" rx="16" fill="url(#grid)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="35" y="53" fill="#9BEBDD" font-size="16" font-family="Consolas,monospace" letter-spacing="1.3">OCEANTWIN / SCIENTIFIC WORKFLOW</text>
+<text x="35" y="95" fill="#F0F8FD" font-size="32" font-weight="700">From measured profiles to model insight.</text>
+<rect x="36" y="127" width="448" height="300" rx="14" fill="url(#sea)" stroke="#55B1CB" stroke-opacity=".6"/>
+<path d="M36 159Q92 142 145 159T254 160T369 159T484 159" fill="none" stroke="#B5F4E7" stroke-width="2.5"/>
+<g stroke="#B0E4EC" stroke-opacity=".22" stroke-dasharray="4 5"><path d="M36 209H484M36 255H484M36 301H484M36 347H484M36 393H484"/></g>
+<g fill="none" stroke="#50E1C9" stroke-width="2" stroke-linecap="round" opacity=".55"><path d="M58 232Q110 201 157 233T266 233T373 233T463 233"/><path d="M58 302Q110 279 160 312T267 308T375 311T463 302"/><path d="M58 372Q126 340 192 374T334 374T463 362"/></g>
+<g stroke="#BCEDFA" stroke-width="2" fill="#E0FEFA"><path d="M130 150V380M255 150V341M381 150V398" stroke-dasharray="5 5" opacity=".6"/><circle cx="130" cy="150" r="7"/><circle cx="255" cy="150" r="7"/><circle cx="381" cy="150" r="7"/><circle cx="130" cy="285" r="5"/><circle cx="255" cy="252" r="5"/><circle cx="381" cy="334" r="5"/></g>
+<rect x="55" y="178" width="160" height="28" rx="14" fill="#0A263E" opacity=".95"/><text x="135" y="197" fill="#BCEBEF" text-anchor="middle" font-size="12">Measured Argo profiles</text>
+<rect x="55" y="390" width="165" height="25" rx="12.5" fill="#0A263E"/><text x="137" y="407" fill="#BCEBEF" text-anchor="middle" font-size="12">Depth-resolved model field</text>
+<g transform="translate(509 128)">
+<rect width="255" height="299" rx="14" fill="#12273C" stroke="#4A778A"/>
+<text x="20" y="34" fill="#E5F3F9" font-size="19" font-weight="600">Model validation</text>
+<g fill="#78E4D0" font-size="33" font-weight="700"><text x="20" y="88">54</text><text x="20" y="160">36</text></g>
+<g fill="#B4CDD9" font-size="14"><text x="20" y="106">Measured profiles</text><text x="20" y="178">Source depth levels</text></g>
+<path d="M20 198H235" stroke="#375367"/>
+<text x="20" y="225" fill="#D8E5ED" font-size="15">RMSE · MAE · Bias</text>
+<text x="20" y="249" fill="#9AB5C6" font-size="12">NetCDF + CSV ingestion</text>
+<text x="20" y="270" fill="#9AB5C6" font-size="12">Source-aware comparisons</text>
+</g>
+<text x="36" y="464" fill="#9AB6C4" font-size="14">Conceptual schematic · not a screenshot or measured chart</text>
+</g></svg>
