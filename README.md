@@ -110,5 +110,4 @@
 **Applied AI:** RAG, LLM evaluation, vector retrieval, LangChain, scikit-learn, NumPy, pandas  
 **Software engineering:** REST APIs, JavaScript, SQL, SQLite, Streamlit, testing, deployment, DSA &amp; OOP
 
-**Also built:** [Warehouse Logistics](https://github.com/sidhesh0706/warehouselogistics) — transactional SQLite inventory and fulfillment system.
 
