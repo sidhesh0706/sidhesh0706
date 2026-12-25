@@ -26,7 +26,7 @@
       <p><a href="https://github.com/sidhesh0706/ReleaseGuard">Explore repository</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/sidhesh0706/OceanTwin"><img src="assets/showcase/oceantwin.svg" alt="OceanTwin workflow schematic, showing measured profiles, depth-resolved model fields and scientific validation; illustration, not screenshot" width="100%" /></a>
+      <a href="https://github.com/sidhesh0706/OceanTwin"><img src="assets/showcase/oceantwin-landing.webp" alt="OceanTwin landing page showing the interactive Earth globe and Explore the ocean entry point" width="100%" /></a>
       <h3>OceanTwin</h3>
       <p><strong>54 measured Argo profiles · 36 depth levels</strong></p>
       <p>Ocean-model validation with historical satellite and ocean data, validated NetCDF/CSV ingestion, and scientific comparisons.</p>
