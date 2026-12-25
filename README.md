@@ -86,28 +86,27 @@
 
 ## Experience &amp; milestones
 
-- **2026 — AI Engineering Intern, Cloudaeon:** Built an internal RAG assistant with document ingestion, vector retrieval, FastAPI, PostgreSQL and React (July–September).
-- **2026 — Smart India Hackathon:** Led OceanTwin to CMRIT's internal selection.
-- **2026 — IMC Prosperity 4:** Algorithmic trading submissions for Rounds 1–3; Global #346 in Round 3.
-- **2025–2026 — Technical Head, MindSpark CMRIT:** Technical events, participant evaluation and team coordination.
-- **Education — CMRIT:** Computer Science, Class of 2028 · CGPA 9.17.
+<picture>
+  <source media="(max-width: 620px)" srcset="assets/showcase/field-record-mobile.svg" />
+  <img src="assets/showcase/field-record.svg" width="100%" alt="Cloudaeon, July–September 2026: AI Engineering Intern, built an internal RAG assistant with FastAPI, PostgreSQL and React. Led OceanTwin to CMRIT’s SIH 2026 internal selection. Competed in IMC Prosperity 4 Rounds 1–3, placing #346 globally in Round 3. Technical Head at MindSpark CMRIT, 2025–26, coordinating events and participant evaluations. Computer Science at CMRIT, Class of 2028, CGPA 9.17." />
+</picture>
 
-## Tech toolkit
+## Tools in practice
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-142338?style=flat-square&amp;logo=python&amp;logoColor=FFD43B" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-142338?style=flat-square&amp;logo=openjdk&amp;logoColor=F97316" alt="Java" />
-  <img src="https://img.shields.io/badge/TypeScript-142338?style=flat-square&amp;logo=typescript&amp;logoColor=83B9FA" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/FastAPI-142338?style=flat-square&amp;logo=fastapi&amp;logoColor=61D6C0" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/React-142338?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-142338?style=flat-square&amp;logo=nextdotjs&amp;logoColor=FFFFFF" alt="Next.js" />
-  <img src="https://img.shields.io/badge/AWS-142338?style=flat-square&amp;logo=amazonwebservices&amp;logoColor=FF9900" alt="AWS" />
-  <img src="https://img.shields.io/badge/PostgreSQL-142338?style=flat-square&amp;logo=postgresql&amp;logoColor=60A5FA" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Docker-142338?style=flat-square&amp;logo=docker&amp;logoColor=73B5FF" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-142338?style=flat-square&amp;logo=git&amp;logoColor=F05032" alt="Git" />
-</p>
+| Engineering question | Where I used it |
+| --- | --- |
+| How can someone check an AI answer? | [MediQuery](https://github.com/sidhesh0706/MediQuery) retrieves passages with PostgreSQL and pgvector, then links each citation to its source page. |
+| What if two volunteers claim the same blankets? | [WarmRelay](https://github.com/sidhesh0706/WarmRelay) uses conditional DynamoDB transactions in AWS Lambda to prevent double allocation. |
+| How do six career tools share an API? | [SkillMint AI](https://github.com/sidhesh0706/skillmint-ai) uses a shared Next.js route with tool-specific generation and output validation. |
 
-**Applied AI:** RAG, LLM evaluation, vector retrieval, LangChain, scikit-learn, NumPy, pandas  
-**Software engineering:** REST APIs, JavaScript, SQL, SQLite, Streamlit, testing, deployment, DSA &amp; OOP
+<details>
+<summary>Full toolkit</summary>
 
+- **Languages** · Python, Java, TypeScript, JavaScript, SQL
+- **Applied AI & data** · RAG, vector retrieval, LLM evaluation, LangChain, scikit-learn, NumPy, pandas
+- **Applications** · FastAPI, REST APIs, React, Next.js, Streamlit
+- **Storage & delivery** · PostgreSQL, SQLite, DynamoDB, AWS, Docker, Git, testing and deployment
+- **Computer science** · Data structures, algorithms and object-oriented programming
+
+</details>
 
