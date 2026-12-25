@@ -1,26 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="252" viewBox="0 0 960 252" role="img" aria-labelledby="title description">
-<title id="title">Sidhesh Panda</title>
-<desc id="description">Editorial identity banner with Sidhesh Panda, AI engineering and software systems, computer science undergraduate at CMRIT in Bengaluru and open to internships.</desc>
-<defs><clipPath id="frame"><rect x="1" y="1" width="958" height="250" rx="10"/></clipPath><pattern id="draft" width="27" height="27" patternUnits="userSpaceOnUse"><path d="M27 0H0V27" fill="none" stroke="#282827" stroke-opacity=".09"/></pattern></defs>
-<g clip-path="url(#frame)">
-  <rect width="960" height="252" fill="#151719"/>
-  <rect x="675" width="285" height="252" fill="#EDE9DF"/>
-  <rect x="675" width="285" height="252" fill="url(#draft)"/>
-  <path d="M675 0V252" stroke="#B9B5AA" stroke-width="1"/>
-  <path d="M42 37V55" stroke="#E3A762" stroke-width="3" stroke-linecap="square"/>
-  <text x="55" y="51" fill="#E3B373" font-family="Consolas,monospace" font-size="13" letter-spacing="1.3">AI ENGINEERING / SOFTWARE SYSTEMS</text>
-  <text x="40" y="114" fill="#F4F0E8" font-family="Georgia,Times New Roman,serif" font-size="61" font-weight="700" letter-spacing="-2.4">Sidhesh Panda.</text>
-  <text x="42" y="151" fill="#D4D4CF" font-family="Segoe UI,Arial,sans-serif" font-size="19">Building practical AI products and dependable backends.</text>
-  <path d="M42 178H635" stroke="#494B4B" stroke-width="1"/>
-  <text x="42" y="202" fill="#E6E3DC" font-family="Segoe UI,Arial,sans-serif" font-size="15">Computer Science · CMRIT · Bengaluru</text>
-  <circle cx="46" cy="227" r="4" fill="#E3A762"/>
-  <text x="58" y="232" fill="#B1B2AE" font-family="Segoe UI,Arial,sans-serif" font-size="14">Class of 2028 · Open to internships and collaborations</text>
-  <g transform="translate(705 24)" stroke="#A49F93" stroke-width="1" fill="none">
-    <path d="M0 20V0H20M206 0H226V20M226 186V206H206M20 206H0V186"/>
-    <path d="M18 103H208M113 17V189" stroke="#B7B1A5" stroke-dasharray="2 6"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title description">
+  <title id="title">Sidhesh Panda</title>
+  <desc id="description">Backend engineering and applied AI. Computer science at CMRIT, class of 2028, Bengaluru.</desc>
+  <defs>
+    <clipPath id="edge"><rect width="1200" height="240" rx="12"/></clipPath>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#111921"/>
+      <stop offset="1" stop-color="#1D2D34"/>
+    </linearGradient>
+    <linearGradient id="wire" x2="1" y2="1">
+      <stop stop-color="#72A5A1"/>
+      <stop offset="1" stop-color="#DFB379"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#78B7AD" stop-opacity=".19"/>
+      <stop offset="1" stop-color="#78B7AD" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#85B1AC" stroke-opacity=".12"/>
+    </pattern>
+    <linearGradient id="fade" x2="1" y2="0">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-color="white"/>
+    </linearGradient>
+    <mask id="grid-fade"><rect x="690" width="510" height="240" fill="url(#fade)"/></mask>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="1200" height="240" fill="url(#background)"/>
+    <ellipse cx="993" cy="134" rx="270" ry="224" fill="url(#light)"/>
+    <rect x="690" width="510" height="240" fill="url(#grid)" mask="url(#grid-fade)"/>
+    <path d="M0 236H1200" stroke="#DAB482" stroke-opacity=".26"/>
+    <g transform="translate(960 120)" fill="none">
+      <circle r="99" stroke="#A8BEB8" stroke-opacity=".23" stroke-dasharray="1 7" stroke-width="2"/>
+      <circle r="76" stroke="#9EB5AD" stroke-opacity=".23"/>
+      <path d="M-129 0H129M0-107V107" stroke="#91B1AB" stroke-opacity=".25" stroke-dasharray="2 5"/>
+      <g transform="rotate(-26)" stroke="url(#wire)">
+        <ellipse rx="126" ry="48" stroke-width="1.35"/>
+        <ellipse rx="108" ry="64" stroke-opacity=".62"/>
+        <ellipse rx="79" ry="79" stroke-opacity=".55"/>
+        <ellipse rx="54" ry="93" stroke-opacity=".55"/>
+        <ellipse rx="23" ry="102" stroke-opacity=".6"/>
+        <path d="M-126 0H126M0-102V102" stroke-opacity=".5"/>
+        <circle cx="118" cy="16" r="4" fill="#EAC38E" stroke="#19262A" stroke-width="2"/>
+        <circle cx="-102" cy="23" r="4" fill="#9ED1C5" stroke="#19262A" stroke-width="2"/>
+      </g>
+      <circle r="6" fill="#EAC38E"/>
+      <circle r="14" stroke="#EAC38E" stroke-opacity=".65"/>
+    </g>
+    <path d="M53 49h24m-12-12v24" stroke="#EAC38E" stroke-width="1.5"/>
+    <text x="91" y="55" fill="#EAC38E" font-family="Consolas,monospace" font-size="20" font-weight="600" letter-spacing="2">BACKEND ENGINEERING / APPLIED AI</text>
+    <text x="49" y="151" fill="#F8F2E7" font-family="Georgia,serif" font-size="92" font-weight="700" letter-spacing="-3.4">Sidhesh Panda</text>
+    <text x="55" y="199" fill="#C6D7D3" font-family="Segoe UI,Arial,sans-serif" font-size="25">Computer Science · CMRIT ’28 · Bengaluru</text>
   </g>
-  <text x="816" y="161" text-anchor="middle" fill="#222526" font-family="Georgia,Times New Roman,serif" font-size="117" font-weight="700" letter-spacing="-10">SP</text>
-  <rect x="877" y="167" width="20" height="5" fill="#A95425"/>
-</g>
-<rect x="1" y="1" width="958" height="250" rx="10" fill="none" stroke="#484949"/>
+  <rect x=".5" y=".5" width="1199" height="239" rx="12" fill="none" stroke="#566865"/>
 </svg>

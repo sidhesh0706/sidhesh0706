@@ -1,5 +1,7 @@
 <div align="center">
-  <img src="assets/showcase/hero.svg" alt="Sidhesh Panda — AI engineering and software systems. Building practical AI products and dependable backends. CMRIT, Class of 2028, Bengaluru." width="100%" />
+  <img src="assets/showcase/hero.svg" alt="Sidhesh Panda · Backend engineering and applied AI · Computer Science, CMRIT ’28, Bengaluru" width="100%" />
+
+  <h3>I spend a lot of time thinking, “Wait, could I build that?” and then giving it a shot.</h3>
 
   <p>
     <a href="https://www.linkedin.com/in/sidhesh-panda/">LinkedIn</a> ·
@@ -8,10 +10,7 @@
     <a href="https://github.com/sidhesh0706?tab=repositories">Repositories</a>
   </p>
 
-  I build practical AI and software systems: from retrieval and evaluation to cloud backends and products people can use. Previously an AI Engineering Intern at Cloudaeon.
 </div>
-
-<p align="center"><img src="assets/showcase/highlights.svg" width="100%" alt="Rotating highlights: first place at Agent Forge 2026; IMC Prosperity 4 global rank 346; CGPA 9.17; AI Engineering Intern at Cloudaeon." /></p>
 
 ## Featured builds
 
@@ -59,26 +58,26 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/sidhesh0706/MediQuery"><img src="https://raw.githubusercontent.com/sidhesh0706/MediQuery/main/docs/screenshots/patient-search.jpg" alt="MediQuery patient history search workspace" width="100%" /></a>
-      <p><a href="https://github.com/sidhesh0706/MediQuery"><strong>MediQuery</strong></a> · Clinical retrieval</p>
-      <p>Patient history search with citation-backed answers from synthetic records.</p>
+      <a href="https://github.com/sidhesh0706/MediQuery"><img src="assets/showcase/mediquery-wide.jpg" alt="MediQuery patient search page" width="100%" /></a><br />
+      <a href="https://github.com/sidhesh0706/MediQuery"><strong>MediQuery</strong></a><br />
+      Citation-backed search over synthetic patient records.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/suyashkumar102/HelioGuard_SF"><img src="https://github.com/user-attachments/assets/fae24717-3f50-4f76-a153-2fe98dd3033a" alt="HelioGuard application screenshot from the project README" width="100%" /></a>
-      <p><a href="https://github.com/suyashkumar102/HelioGuard_SF"><strong>HelioGuard</strong></a> · Space weather</p>
-      <p>Experimental 24-hour solar-flare forecasts from NOAA observations, with model explanation and verification.</p>
+      <a href="https://github.com/suyashkumar102/HelioGuard_SF"><img src="assets/showcase/helioguard-wide.jpg" alt="HelioGuard solar-flare forecast landing page" width="100%" /></a><br />
+      <a href="https://github.com/suyashkumar102/HelioGuard_SF"><strong>HelioGuard</strong></a><br />
+      Experimental 24-hour solar-flare forecasts.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/sidhesh0706/project8PM"><img src="assets/showcase/project8pm-evaluation.svg" alt="project8PM benchmark composition: 23 documented simulated tickets across four task tiers" width="100%" /></a>
-      <p><a href="https://github.com/sidhesh0706/project8PM"><strong>project8PM</strong></a> · Agent evaluation</p>
-      <p>23 simulated IT helpdesk and security tickets testing policy-aware investigation.</p>
+      <a href="https://github.com/sidhesh0706/project8PM"><img src="assets/showcase/project8pm-wide.svg" alt="project8PM benchmark chart showing 23 simulated tickets across four tiers" width="100%" /></a><br />
+      <a href="https://github.com/sidhesh0706/project8PM"><strong>project8PM</strong></a><br />
+      Agent evaluation across 23 simulated IT tickets.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/sidhesh0706/Blackout"><img src="https://raw.githubusercontent.com/sidhesh0706/Blackout/main/docs/screenshots/workspace.png" alt="Blackout recovery workspace showing containment topology and verification controls" width="100%" /></a>
-      <p><a href="https://github.com/sidhesh0706/Blackout"><strong>Blackout</strong></a> · Recovery security</p>
-      <p>Real SQLite restore and containment verification across eight challenge scenarios and 11 integration tests.</p>
+      <a href="https://github.com/sidhesh0706/Blackout"><img src="assets/showcase/blackout-wide.jpg" alt="Blackout SQLite restore and containment verification workspace" width="100%" /></a><br />
+      <a href="https://github.com/sidhesh0706/Blackout"><strong>Blackout</strong></a><br />
+      Containment checks after SQLite restores.
     </td>
   </tr>
 </table>
@@ -86,10 +85,10 @@
 ## Experience &amp; milestones
 
 - **2026 — AI Engineering Intern, Cloudaeon:** Built an internal RAG assistant with document ingestion, vector retrieval, FastAPI, PostgreSQL and React (July–September).
-- **2026 — Agent Forge:** Won first place as part of Team LLmborghini with ReleaseGuard.
 - **2026 — Smart India Hackathon:** Led OceanTwin to CMRIT's internal selection.
 - **2026 — IMC Prosperity 4:** Algorithmic trading submissions for Rounds 1–3; Global #346 in Round 3.
 - **2025–2026 — Technical Head, MindSpark CMRIT:** Technical events, participant evaluation and team coordination.
+- **Education — CMRIT:** Computer Science, Class of 2028 · CGPA 9.17.
 
 ## Tech toolkit
 
