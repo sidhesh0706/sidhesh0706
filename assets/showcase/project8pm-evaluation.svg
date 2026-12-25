@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="480" viewBox="0 0 900 480" role="img" aria-labelledby="title description">
+<title id="title">project8PM — operational agent benchmark</title>
+<desc id="description">23 documented simulated IT helpdesk and security tickets across four tiers. Easy 5, medium 5, hard 7, security 6. This is an illustration of the documented benchmark composition, not a screenshot.</desc>
+<rect width="900" height="480" fill="#151719"/>
+<rect x="0" y="0" width="900" height="5" fill="#D8A566"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+  <text x="35" y="47" fill="#D8A566" font-family="Consolas,monospace" font-size="15" letter-spacing="1.5">PROJECT8PM / OPENENV</text>
+  <text x="34" y="105" fill="#F4F0E8" font-family="Georgia,Times New Roman,serif" font-size="44" font-weight="700">Operational agent benchmark</text>
+  <text x="36" y="138" fill="#C3C4BE" font-size="20">Policy-aware investigation · security decisions</text>
+  <path d="M35 161H865" stroke="#535553"/>
+  <rect x="35" y="186" width="248" height="233" fill="#EDE9DF"/>
+  <text x="59" y="274" fill="#242625" font-family="Georgia,Times New Roman,serif" font-size="91" font-weight="700">23</text>
+  <text x="61" y="311" fill="#242625" font-size="21" font-weight="600">simulated tickets</text>
+  <text x="61" y="347" fill="#50544D" font-size="15">4 documented task tiers</text>
+  <text x="61" y="370" fill="#50544D" font-size="15">Shared organizational state</text>
+  <g font-size="18" fill="#E9E7DF">
+    <text x="318" y="215">Easy</text><rect x="437" y="197" width="360" height="19" fill="#303331"/><rect x="437" y="197" width="257.14285714285717" height="19" fill="#8C9686"/><text x="848" y="215" fill="#F4F0E8" text-anchor="end" font-weight="600">5</text><text x="318" y="269">Medium</text><rect x="437" y="251" width="360" height="19" fill="#303331"/><rect x="437" y="251" width="257.14285714285717" height="19" fill="#8C9686"/><text x="848" y="269" fill="#F4F0E8" text-anchor="end" font-weight="600">5</text><text x="318" y="323">Hard</text><rect x="437" y="305" width="360" height="19" fill="#303331"/><rect x="437" y="305" width="360" height="19" fill="#D8A566"/><text x="848" y="323" fill="#F4F0E8" text-anchor="end" font-weight="600">7</text><text x="318" y="377">Security</text><rect x="437" y="359" width="360" height="19" fill="#303331"/><rect x="437" y="359" width="308.57142857142856" height="19" fill="#8C9686"/><text x="848" y="377" fill="#F4F0E8" text-anchor="end" font-weight="600">6</text>
+  </g>
+  <text x="35" y="455" fill="#A5A8A1" font-size="14">Benchmark composition from repository documentation</text>
+</g>
+</svg>

@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/showcase/hero.svg" alt="Sidhesh Panda — intelligent systems, real-world impact. Applied AI, backend engineering, and full-stack products. CMRIT, Class of 2028, Bengaluru." width="100%" />
+  <img src="assets/showcase/hero.svg" alt="Sidhesh Panda — AI engineering and software systems. Building practical AI products and dependable backends. CMRIT, Class of 2028, Bengaluru." width="100%" />
 
   <p>
     <a href="https://www.linkedin.com/in/sidhesh-panda/">LinkedIn</a> ·
@@ -56,9 +56,32 @@
 
 ## Beyond the featured builds
 
-<img src="assets/showcase/ecosystem.svg" width="100%" alt="Additional projects: MediQuery — clinical retrieval and citations; project8PM — operational agent evaluation; AI Safety Content Guide — security education; IMC Prosperity — algorithmic trading." />
-
-<p align="center"><a href="https://github.com/sidhesh0706/MediQuery">MediQuery</a> · <a href="https://github.com/sidhesh0706/project8PM">project8PM</a> · <a href="https://github.com/sidhesh0706/safetycontent">AI Safety Guide</a> · <a href="https://github.com/sidhesh0706/imc">IMC Prosperity</a></p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sidhesh0706/MediQuery"><img src="https://raw.githubusercontent.com/sidhesh0706/MediQuery/main/docs/screenshots/patient-search.jpg" alt="MediQuery patient history search workspace" width="100%" /></a>
+      <p><a href="https://github.com/sidhesh0706/MediQuery"><strong>MediQuery</strong></a> · Clinical retrieval</p>
+      <p>Patient history search with citation-backed answers from synthetic records.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/suyashkumar102/HelioGuard_SF"><img src="https://github.com/user-attachments/assets/fae24717-3f50-4f76-a153-2fe98dd3033a" alt="HelioGuard application screenshot from the project README" width="100%" /></a>
+      <p><a href="https://github.com/suyashkumar102/HelioGuard_SF"><strong>HelioGuard</strong></a> · Space weather</p>
+      <p>Experimental 24-hour solar-flare forecasts from NOAA observations, with model explanation and verification.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sidhesh0706/project8PM"><img src="assets/showcase/project8pm-evaluation.svg" alt="project8PM benchmark composition: 23 documented simulated tickets across four task tiers" width="100%" /></a>
+      <p><a href="https://github.com/sidhesh0706/project8PM"><strong>project8PM</strong></a> · Agent evaluation</p>
+      <p>23 simulated IT helpdesk and security tickets testing policy-aware investigation.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sidhesh0706/Blackout"><img src="https://raw.githubusercontent.com/sidhesh0706/Blackout/main/docs/screenshots/workspace.png" alt="Blackout recovery workspace showing containment topology and verification controls" width="100%" /></a>
+      <p><a href="https://github.com/sidhesh0706/Blackout"><strong>Blackout</strong></a> · Recovery security</p>
+      <p>Real SQLite restore and containment verification across eight challenge scenarios and 11 integration tests.</p>
+    </td>
+  </tr>
+</table>
 
 ## Experience &amp; milestones
 
